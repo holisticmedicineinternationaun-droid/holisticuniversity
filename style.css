@@ -1,20 +1,20 @@
 :root {
-    --primary-color: #2c1708;
-    /* Dark Antique Brown */
-    --secondary-color: #1a0f05;
-    /* Deep Black-Brown */
-    --gold-main: #d4af37;
+    --primary-color: #0F5132;
+    /* Dark Emerald Green */
+    --secondary-color: #071910;
+    /* Deep Black-Emerald */
+    --gold-main: #D4AF37;
     /* Metallic Gold */
-    --gold-light: #f3e5ab;
-    /* Soft Vanilla Gold */
-    --gold-dark: #996515;
-    /* Golden Brown */
-    --text-dark: #3a2b22;
-    /* Warm Dark Brown for text */
-    --bg-light: #fdfaf6;
-    /* Warm Paper White */
-    --bg-dark: #1e130c;
-    /* Very Dark Brown (almost black) */
+    --gold-light: #F3E5AB;
+    /* Soft Metallic Gold */
+    --gold-dark: #9A7B1C;
+    /* Deep Gold */
+    --text-dark: #16231C;
+    /* Deep Dark Slate-Emerald */
+    --bg-light: #F6FAF8;
+    /* Crisp Light Background */
+    --bg-dark: #060908;
+    /* Deep Black */
     --white: #fff;
     --transition: all 0.3s ease;
 }
@@ -173,8 +173,8 @@ body {
     transform: translate(-50%, -50%);
     width: 600px;
     height: 600px;
-    background: url('Albums/University_Assets/university-brand-mark.png') center/contain no-repeat;
-    opacity: 0.06;
+    background: url('Albums/University_Assets/viahm-emblem.png') center/contain no-repeat;
+    opacity: 0.05;
     pointer-events: none;
     z-index: -10;
     filter: grayscale(1);
@@ -344,7 +344,11 @@ ul {
 }
 
 .header-brand-mark img {
-    height: 85px;
+    height: 75px;
+    width: 75px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 1.5px solid var(--gold-main);
     /* Balanced size */
     filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.4));
     transition: var(--transition);
@@ -433,7 +437,7 @@ ul {
 }
 
 .dropdown-menu li a:hover {
-    background: rgba(230, 184, 65, 0.1);
+    background: rgba(212, 175, 55, 0.1);
     color: var(--gold-main);
     padding-right: 25px;
     /* Adds a nice academic indentation effect */
@@ -448,7 +452,7 @@ ul {
 
 .btn-register-nav:hover {
     transform: translateY(-2px);
-    box-shadow: 0 5px 15px rgba(230, 184, 65, 0.4);
+    box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
 }
 
 .mobile-menu-btn {
@@ -476,8 +480,8 @@ ul {
     left: 0;
     width: 100%;
     height: 100%;
-    /* Dark brown antique gradient for the hero */
-    background: linear-gradient(135deg, rgba(30, 19, 12, 0.95), rgba(44, 23, 8, 0.85));
+    /* Emerald and black gradient overlay for the hero */
+    background: linear-gradient(135deg, rgba(6, 9, 8, 0.94), rgba(15, 81, 50, 0.86));
 }
 
 .hero-content {
@@ -491,7 +495,7 @@ ul {
     color: var(--gold-light);
     display: inline-block;
     padding: 5px 15px;
-    background: rgba(230, 184, 65, 0.1);
+    background: rgba(212, 175, 55, 0.1);
     border-radius: 20px;
     margin-bottom: 15px;
     font-size: 1.2rem;
@@ -538,7 +542,7 @@ ul {
 .btn-primary:hover {
     background: var(--gold-light);
     transform: translateY(-3px);
-    box-shadow: 0 10px 20px rgba(230, 184, 65, 0.3);
+    box-shadow: 0 10px 20px rgba(212, 175, 55, 0.3);
 }
 
 .btn-secondary {
@@ -660,8 +664,8 @@ ul {
     content: '';
     position: absolute;
     inset: 0;
-    /* Antiqued brown gradient overlay for slides */
-    background: linear-gradient(to top, rgba(44, 23, 8, 0.98), rgba(44, 23, 8, 0.5));
+    /* Emerald-black gradient overlay for slides */
+    background: linear-gradient(to top, rgba(6, 9, 8, 0.96), rgba(15, 81, 50, 0.55));
 }
 
 .slide-content {
@@ -701,7 +705,7 @@ ul {
     color: var(--gold-main);
     border-color: var(--gold-main);
     transform: translateY(-5px) scale(1.03);
-    box-shadow: 0 10px 25px rgba(230, 184, 65, 0.3);
+    box-shadow: 0 10px 25px rgba(212, 175, 55, 0.3);
 }
 
 .slider-btn {
@@ -785,13 +789,13 @@ ul {
 
 .btn-gold-large:hover {
     transform: translateY(-5px);
-    box-shadow: 0 15px 30px rgba(230, 184, 65, 0.4);
+    box-shadow: 0 15px 30px rgba(212, 175, 55, 0.4);
 }
 
 /* Clinic Portal Section */
 .clinic-portal {
     padding: 100px 0;
-    background: linear-gradient(135deg, #1b3d2f 0%, #2e5a41 50%, #d4af37 100%);
+    background: linear-gradient(135deg, #060908 0%, #0F5132 65%, #9A7B1C 100%);
     color: var(--white);
     text-align: center;
     position: relative;
@@ -833,7 +837,7 @@ ul {
     align-items: center;
     gap: 15px;
     background: linear-gradient(135deg, #d4af37, #f3e5ab);
-    color: #1b3d2f !important;
+    color: #060908 !important;
     padding: 18px 45px;
     border-radius: 50px;
     font-size: 1.3rem;
@@ -846,7 +850,7 @@ ul {
 .btn-clinic:hover {
     transform: translateY(-5px);
     box-shadow: 0 15px 30px rgba(212, 175, 55, 0.4);
-    color: #1b3d2f !important;
+    color: #060908 !important;
 }
 
 .clinic-icon {
@@ -891,7 +895,7 @@ ul {
         width: 85%;
         max-width: 300px;
         height: 100vh;
-        background: rgba(15, 10, 5, 1);
+        background: rgba(6, 12, 9, 0.98);
         transform: none;
         transition: right 0.4s cubic-bezier(0.4, 0, 0.2, 1);
         border-right: 2px solid var(--gold-main);
@@ -1191,8 +1195,8 @@ ul {
 /* Global Network Map Section - Dark Gold Theme (As per Screenshot) */
 .global-network-section {
     padding: 80px 0;
-    background: #1a0f05;
-    /* Deep Black-Brown matching the site */
+    background: #070B09;
+    /* Deep Black matching the site */
     position: relative;
     border-top: 5px solid var(--gold-dark);
     overflow: hidden;
@@ -1228,7 +1232,7 @@ ul {
     position: absolute;
     bottom: 20px;
     right: 20px;
-    background: rgba(30, 19, 12, 0.9);
+    background: rgba(6, 15, 10, 0.92);
     padding: 15px;
     border-radius: 12px;
     border: 1px solid var(--gold-main);
@@ -1343,8 +1347,8 @@ ul {
 
 /* Dark themed popups for better consistency */
 .leaflet-popup-content-wrapper {
-    background: #2c1708 !important;
-    /* Deep Brown */
+    background: #0F5132 !important;
+    /* Dark Emerald Green */
     color: var(--gold-light) !important;
     border-radius: 12px !important;
     border: 1px solid var(--gold-main);
@@ -1359,7 +1363,7 @@ ul {
 }
 
 .leaflet-popup-tip {
-    background: #2c1708 !important;
+    background: #0F5132 !important;
     border: 1px solid var(--gold-main);
 }
 
@@ -1503,7 +1507,7 @@ ul {
 }
 
 .fast-btn.btn-navy {
-    background: #001f3f;
+    background: #0B2E1E;
     color: #fff !important;
     border: 1px solid rgba(255, 255, 255, 0.1);
 }
@@ -1532,7 +1536,7 @@ ul {
 }
 
 .footer-fast-bar .dropdown-menu {
-    background: rgba(30, 19, 12, 0.98);
+    background: rgba(7, 16, 11, 0.98);
     backdrop-filter: blur(10px);
     border: 1px solid var(--gold-main);
     border-radius: 15px;
@@ -1622,7 +1626,7 @@ ul {
 /* Researcher Corner Section */
 .researcher-corner {
     padding: 100px 0;
-    background: #fdfaf6;
+    background: #F6FAF8;
     position: relative;
     overflow: hidden;
 }
@@ -2751,7 +2755,7 @@ ul {
    ========================================================================== */
 
 .doctor-sidebar {
-    background: linear-gradient(180deg, #1a0f05 0%, #2c1708 100%);
+    background: linear-gradient(180deg, #060908 0%, #0F5132 100%);
     border-inline-end: 2px solid var(--gold-dark);
 }
 
@@ -3124,7 +3128,140 @@ ul {
 }
 
 .quick-actions-section {
-    background: #f9f7f3;
+    background: #F2F7F4;
     border-radius: 12px;
     padding: 25px;
+}
+
+/* VIAHM Mission & Academic Program Overview */
+.viahm-mission-section {
+    padding: 85px 0;
+    background: linear-gradient(135deg, #060908 0%, #0F5132 100%);
+    color: var(--white);
+    border-top: 3px solid var(--gold-main);
+    border-bottom: 3px solid var(--gold-main);
+}
+
+.viahm-mission-banner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-bottom: 45px;
+    text-align: start;
+}
+
+.viahm-mission-banner img {
+    max-width: 440px;
+    width: 100%;
+    border-radius: 14px;
+    border: 2px solid var(--gold-main);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.55);
+}
+
+.viahm-mission-text {
+    flex: 1;
+    min-width: 280px;
+    max-width: 650px;
+}
+
+.viahm-mission-text h2 {
+    color: var(--gold-main);
+    font-family: 'Amiri', serif;
+    font-size: 2.2rem;
+    margin-bottom: 14px;
+}
+
+.viahm-mission-text p {
+    color: #e6efe9;
+    font-size: 1.15rem;
+    line-height: 1.85;
+}
+
+.viahm-pillars-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 20px;
+}
+
+.viahm-pillar-card {
+    background: rgba(6, 9, 8, 0.55);
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    border-radius: 14px;
+    padding: 24px 20px;
+    text-align: center;
+    transition: var(--transition);
+}
+
+.viahm-pillar-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold-main);
+    box-shadow: 0 10px 25px rgba(212, 175, 55, 0.2);
+}
+
+.viahm-pillar-card i {
+    font-size: 2rem;
+    color: var(--gold-main);
+    margin-bottom: 12px;
+}
+
+.viahm-pillar-card h3 {
+    color: var(--gold-light);
+    font-size: 1.15rem;
+    margin-bottom: 8px;
+}
+
+.viahm-pillar-card p {
+    color: #d4e3da;
+    font-size: 0.95rem;
+    line-height: 1.65;
+}
+
+.viahm-program-section {
+    padding: 85px 0;
+    background: var(--white);
+    border-bottom: 1px solid rgba(15, 81, 50, 0.12);
+}
+
+.viahm-program-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.viahm-spec-card {
+    background: var(--bg-light);
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    border-top: 4px solid var(--primary-color);
+    border-radius: 14px;
+    padding: 24px 20px;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+    transition: var(--transition);
+}
+
+.viahm-spec-card:hover {
+    transform: translateY(-4px);
+    border-top-color: var(--gold-main);
+}
+
+.viahm-spec-card i {
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.viahm-spec-value {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--primary-color);
+    margin-bottom: 6px;
+}
+
+.viahm-spec-label {
+    font-size: 0.95rem;
+    color: #4a5d52;
+    font-weight: 600;
 }

@@ -4,9 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="الهيئة التدريسية والكوادر الأكاديمية - دليل أعضاء هيئة التدريس والمدربين المعتمدين في الجامعة العالمية الافتراضية للطب الشمولي والعلوم التطبيقية">
-    <title>الهيئة الأكاديمية والكوادر التدريسية - الجامعة العالمية الافتراضية للطب الشمولي</title>
-    <link rel="icon" type="image/png" href="Albums/University_Assets/university-brand-mark.png">
+    <meta name="description" content="الهيئة التدريسية والكوادر الأكاديمية - دليل أعضاء هيئة التدريس والمدربين المعتمدين في الأكاديمية العالمية الافتراضية للطب الشمولي والعلوم التطبيقية (VIAHM)">
+    <title>الهيئة الأكاديمية والكوادر التدريسية - الأكاديمية العالمية الافتراضية للطب الشمولي والعلوم التطبيقية | VIAHM</title>
+    <link rel="icon" type="image/png" href="Albums/University_Assets/viahm-favicon.png">
+    <meta property="og:title" content="الهيئة الأكاديمية والكوادر التدريسية - VIAHM">
+    <meta property="og:description" content="دليل أعضاء هيئة التدريس والمدربين في الأكاديمية العالمية الافتراضية للطب الشمولي والعلوم التطبيقية (VIAHM).">
+    <meta property="og:image" content="https://holisticmedicineinternationaun-droid.github.io/holisticuniversity/Albums/University_Assets/viahm-banner.jpg">
     <!-- Modern Typography -->
     <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
@@ -14,21 +17,21 @@
     <script src="faculty_data.js"></script>
     <style>
         :root {
-            --primary-navy: #0f1e36;
-            --secondary-navy: #182e4e;
-            --navy-light: #243f66;
-            --gold-accent: #c9a341;
-            --gold-light: #f5eccb;
-            --gold-dark: #9a7822;
-            --bg-parchment: #f6f8fb;
+            --primary-navy: #0F5132;
+            --secondary-navy: #071910;
+            --navy-light: #146C43;
+            --gold-accent: #D4AF37;
+            --gold-light: #F3E5AB;
+            --gold-dark: #9A7B1C;
+            --bg-parchment: #F6FAF8;
             --card-bg: #ffffff;
             --text-dark: #192231;
             --text-muted: #5e6b7d;
             --border-subtle: #e5eaf2;
             --border-gold: rgba(201, 163, 65, 0.35);
-            --shadow-sm: 0 4px 12px rgba(15, 30, 54, 0.05);
-            --shadow-md: 0 10px 28px rgba(15, 30, 54, 0.08);
-            --shadow-lg: 0 18px 45px rgba(15, 30, 54, 0.14);
+            --shadow-sm: 0 4px 12px rgba(15, 81, 50, 0.06);
+            --shadow-md: 0 10px 28px rgba(15, 81, 50, 0.09);
+            --shadow-lg: 0 18px 45px rgba(15, 81, 50, 0.16);
         }
 
         * {
@@ -45,7 +48,7 @@
 
         /* Hero Section */
         .faculty-hero {
-            background: linear-gradient(135deg, rgba(15, 30, 54, 0.97), rgba(24, 46, 78, 0.94)), url('Albums/University_Assets/university-full-emblem.png') center/cover no-repeat;
+            background: linear-gradient(135deg, rgba(6, 9, 8, 0.94), rgba(15, 81, 50, 0.90)), url('Albums/University_Assets/viahm-banner.jpg') center/cover no-repeat;
             color: #ffffff;
             padding: 70px 0 55px;
             text-align: center;
@@ -232,7 +235,7 @@
         }
 
         .filter-pill span.count-tag {
-            background: rgba(15, 30, 54, 0.1);
+            background: rgba(15, 81, 50, 0.1);
             color: var(--primary-navy);
             font-size: 0.76rem;
             padding: 2px 7px;
@@ -250,7 +253,7 @@
             background: var(--primary-navy);
             color: #ffffff;
             border-color: var(--primary-navy);
-            box-shadow: 0 4px 12px rgba(15, 30, 54, 0.22);
+            box-shadow: 0 4px 12px rgba(15, 81, 50, 0.22);
         }
 
         .filter-pill.active span.count-tag {
@@ -353,7 +356,7 @@
 
         .faculty-status-badge.leadership {
             background: linear-gradient(135deg, rgba(201, 163, 65, 0.95), rgba(154, 120, 34, 0.95));
-            color: #0f1e36;
+            color: #0F5132;
             font-weight: 800;
             border: 1px solid var(--gold-light);
         }
@@ -488,7 +491,7 @@
         .btn-view-profile:hover {
             background: var(--navy-light);
             border-color: var(--navy-light);
-            box-shadow: 0 4px 12px rgba(15, 30, 54, 0.2);
+            box-shadow: 0 4px 12px rgba(15, 81, 50, 0.2);
         }
 
         .quick-contact-icons {
@@ -513,7 +516,7 @@
 
         .quick-contact-btn:hover {
             background: var(--gold-accent);
-            color: #0f1e36;
+            color: #0F5132;
             transform: translateY(-2px);
         }
 
@@ -547,7 +550,7 @@
             left: 0;
             right: 0;
             bottom: 0;
-            background: rgba(15, 30, 54, 0.7);
+            background: rgba(6, 9, 8, 0.75);
             backdrop-filter: blur(6px);
             z-index: 1000;
             display: flex;
@@ -779,7 +782,7 @@
                 <span style="color: rgba(255,255,255,0.3);">|</span>
                 <a href="faculty.html" style="color: var(--gold-light); font-weight: 700; text-decoration: none; font-size: 0.85rem;">الهيئة الأكاديمية</a>
                 <span style="color: rgba(255,255,255,0.3);">|</span>
-                <a href="constitution.html" style="color: var(--white); text-decoration: none; font-size: 0.85rem;">دستور الجامعة</a>
+                <a href="constitution.html" style="color: var(--white); text-decoration: none; font-size: 0.85rem;">النظام الأساسي</a>
                 <span style="color: rgba(255,255,255,0.3);">|</span>
                 <a href="student-regulations.html" style="color: var(--white); text-decoration: none; font-size: 0.85rem;">لوائح الطلبة</a>
                 <span style="color: rgba(255,255,255,0.3);">|</span>
@@ -790,7 +793,7 @@
 
             <div class="top-brand-mark" style="flex: 1; display: flex; justify-content: center;">
                 <a href="index.html">
-                    <img src="Albums/University_Assets/university-brand-mark.png" alt="University Brand Mark" style="height: 55px; filter: contrast(110%) brightness(120%);">
+                    <img src="Albums/University_Assets/viahm-emblem.png" alt="شعار VIAHM" style="height: 55px; width: 55px; border-radius: 50%; object-fit: cover;">
                 </a>
             </div>
 
@@ -811,14 +814,14 @@
         <div class="container header-container" style="justify-content: space-between; display: flex; padding: 12px 0;">
             <div class="logo">
                 <a href="index.html" style="display: flex; align-items: center; text-decoration: none;">
-                    <img src="Albums/University_Assets/university-full-emblem.png" alt="University Logo" class="logo-image" style="height: 60px;">
+                    <img src="Albums/University_Assets/viahm-emblem.png" alt="شعار الأكاديمية العالمية الافتراضية (VIAHM)" class="logo-image" style="height: 60px; width: 60px; border-radius: 50%; object-fit: cover;">
                 </a>
             </div>
             <nav class="main-nav">
                 <ul class="nav-links">
                     <li><a href="index.html">الرئيسية</a></li>
                     <li><a href="faculty.html" style="color: var(--gold-main); font-weight: bold;">الهيئة الأكاديمية</a></li>
-                    <li><a href="constitution.html">دستور الجامعة</a></li>
+                    <li><a href="constitution.html">النظام الأساسي</a></li>
                     <li><a href="student-regulations.html">لوائح الطلبة</a></li>
                     <li><a href="curriculum.html">الخزانة الرقمية</a></li>
                     <li><a href="tuition-fees.html">الرسوم الدراسية</a></li>
@@ -835,7 +838,7 @@
             <span class="faculty-badge"><i class="fas fa-award"></i> السجل الأكاديمي والمهني المعتمد</span>
             <h1>الهيئة الأكاديمية ونخبة الكوادر التدريسية</h1>
             <p class="subtitle">
-                الدليل الرسمي المعتمد لأعضاء مجلس الإدارة وهيئة التدريس والخبراء الدوليين في الجامعة العالمية الافتراضية للطب الشمولي والعلوم التطبيقية.
+                الدليل الرسمي المعتمد لأعضاء مجلس الإدارة وهيئة التدريس والخبراء الدوليين في الأكاديمية العالمية الافتراضية للطب الشمولي والعلوم التطبيقية (VIAHM).
             </p>
 
             <!-- Stats Strip -->
@@ -878,7 +881,7 @@
                     <span class="count-tag" id="count-all">0</span>
                 </button>
                 <button class="filter-pill" data-filter="leadership">
-                    <span><i class="fas fa-landmark" style="color: var(--gold-accent);"></i> قيادة الجامعة</span>
+                    <span><i class="fas fa-landmark" style="color: var(--gold-accent);"></i> قيادة الأكاديمية</span>
                     <span class="count-tag" id="count-leadership">0</span>
                 </button>
                 <button class="filter-pill" data-filter="herbal">
@@ -942,9 +945,9 @@
         <div class="container">
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px; margin-bottom: 40px;">
                 <div>
-                    <img src="Albums/University_Assets/university-full-emblem.png" alt="University Logo" style="height: 70px; margin-bottom: 15px;">
+                    <img src="Albums/University_Assets/viahm-emblem.png" alt="شعار الأكاديمية (VIAHM)" style="height: 80px; width: 80px; border-radius: 50%; object-fit: cover; margin-bottom: 15px;">
                     <p style="color: #ccc; line-height: 1.8; font-size: 0.95rem;">
-                        الجامعة العالمية الافتراضية للطب الشمولي والعلوم التطبيقية - صرح أكاديمي رائد يجمع بين أصالة الطب التكميلي وأحدث التطورات العلمية والتقنية.
+                        الأكاديمية العالمية الافتراضية للطب الشمولي والعلوم التطبيقية (VIAHM) - صرح أكاديمي رائد يجمع بين أصالة الطب التكميلي وأحدث التطورات العلمية والتقنية.
                     </p>
                 </div>
 
@@ -952,7 +955,7 @@
                     <h4 style="color: var(--gold-main); margin-bottom: 20px; font-family: 'Amiri', serif; font-size: 1.3rem;">روابط دستورية وأكاديمية</h4>
                     <ul style="list-style: none; padding: 0; line-height: 2;">
                         <li><a href="faculty.html" style="color: #fff; text-decoration: none;"><i class="fas fa-chevron-left" style="color: var(--gold-main); font-size: 0.8rem; margin-inline-end: 8px;"></i> الهيئة الأكاديمية والكوادر</a></li>
-                        <li><a href="constitution.html" style="color: #fff; text-decoration: none;"><i class="fas fa-chevron-left" style="color: var(--gold-main); font-size: 0.8rem; margin-inline-end: 8px;"></i> دستور الجامعة والنظام الداخلي</a></li>
+                        <li><a href="constitution.html" style="color: #fff; text-decoration: none;"><i class="fas fa-chevron-left" style="color: var(--gold-main); font-size: 0.8rem; margin-inline-end: 8px;"></i> النظام الأساسي واللائحة الداخلية</a></li>
                         <li><a href="ethics.html" style="color: #fff; text-decoration: none;"><i class="fas fa-chevron-left" style="color: var(--gold-main); font-size: 0.8rem; margin-inline-end: 8px;"></i> ميثاق أخلاقيات الممارسة</a></li>
                         <li><a href="curriculum.html" style="color: #fff; text-decoration: none;"><i class="fas fa-chevron-left" style="color: var(--gold-main); font-size: 0.8rem; margin-inline-end: 8px;"></i> الخزانة الرقمية للمناهج</a></li>
                     </ul>
@@ -969,7 +972,7 @@
             </div>
 
             <div style="text-align: center; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); color: #aaa; font-size: 0.9rem;">
-                &copy; 2026 جميع الحقوق محفوظة - الجامعة العالمية الافتراضية للطب الشمولي والعلوم التطبيقية.
+                &copy; 2026 جميع الحقوق محفوظة - الأكاديمية العالمية الافتراضية للطب الشمولي والعلوم التطبيقية (VIAHM).
             </div>
         </div>
     </footer>
@@ -981,7 +984,7 @@
             if (!img) return;
             const container = img.parentElement;
             if (container) {
-                container.innerHTML = '<span class="faculty-avatar-monogram">' + (initials || 'جامعة') + '</span>';
+                container.innerHTML = '<span class="faculty-avatar-monogram">' + (initials || 'VIAHM') + '</span>';
             }
         }
 
@@ -1015,7 +1018,7 @@
 
             const credentialsHtml = (member.credentials && member.credentials.length > 0)
                 ? member.credentials.map(c => '<li class="modal-credential-item"><i class="fas fa-check-circle"></i><span>' + c + '</span></li>').join('')
-                : '<li class="modal-credential-item"><i class="fas fa-info-circle"></i><span>المؤهلات التفصيلية موثقة ومعتمدة من عمادة الجامعة.</span></li>';
+                : '<li class="modal-credential-item"><i class="fas fa-info-circle"></i><span>المؤهلات التفصيلية موثقة ومعتمدة من عمادة الأكاديمية.</span></li>';
 
             let contactsHtml = '';
             if (member.location) {
@@ -1053,7 +1056,7 @@
             modalBodyContent.innerHTML = 
                 '<div>' +
                     '<h4 class="modal-section-title"><i class="fas fa-user-circle"></i> النبذة المهنية والتعريفية</h4>' +
-                    '<div class="modal-summary-text">' + (member.summaryAr || 'عضو الهيئة التدريسية والأكاديمية المعتمد بالجامعة.') + '</div>' +
+                    '<div class="modal-summary-text">' + (member.summaryAr || 'عضو الهيئة التدريسية والأكاديمية المعتمد بالأكاديمية.') + '</div>' +
                 '</div>' +
                 '<div>' +
                     '<h4 class="modal-section-title"><i class="fas fa-stethoscope"></i> التوصيف والتخصص الأكاديمي</h4>' +
@@ -1165,7 +1168,7 @@
                         ? member.credentials.slice(0, 2).map(c => 
                             '<div class="credentials-item"><i class="fas fa-check-circle"></i><span>' + c + '</span></div>'
                           ).join('')
-                        : '<div class="credentials-item"><i class="fas fa-certificate"></i><span>معتمد وموثق لدى المجلس العلمي للجامعة</span></div>';
+                        : '<div class="credentials-item"><i class="fas fa-certificate"></i><span>معتمد وموثق لدى المجلس العلمي للأكاديمية</span></div>';
 
                     let contactButtons = '';
                     if (member.phone) {
@@ -1184,7 +1187,7 @@
                     return '<div class="faculty-card" data-id="' + member.id + '">' +
                         '<div class="card-top-banner">' +
                             '<span class="faculty-status-badge ' + (isLeadership ? 'leadership' : '') + '">' +
-                                '<i class="fas ' + (isLeadership ? 'fa-crown' : 'fa-check-circle') + '" style="color: ' + (isLeadership ? '#0f1e36' : '#4ade80') + ';"></i> ' +
+                                '<i class="fas ' + (isLeadership ? 'fa-crown' : 'fa-check-circle') + '" style="color: ' + (isLeadership ? '#0F5132' : '#4ade80') + ';"></i> ' +
                                 member.status +
                             '</span>' +
                             (member.location ? '<span class="location-tag-banner"><i class="fas fa-map-marker-alt"></i> ' + member.location.split('،')[0] + '</span>' : '') +
@@ -1195,7 +1198,7 @@
                             '<div class="faculty-role-text"><i class="fas fa-user-tie"></i> ' + member.roleAr + '</div>' +
                             '<div><span class="specialization-tag"><i class="fas fa-bookmark" style="margin-left: 5px;"></i> ' + member.specializationAr + '</span></div>' +
                             '<div class="specialization-en-tag">' + member.specializationEn + '</div>' +
-                            '<div class="card-summary-preview">' + (member.summaryAr || 'عضو الهيئة التدريسية المعتمدة بالجامعة العالمية للطب الشمولي.') + '</div>' +
+                            '<div class="card-summary-preview">' + (member.summaryAr || 'عضو الهيئة التدريسية المعتمدة بالأكاديمية العالمية الافتراضية للطب الشمولي والعلوم التطبيقية (VIAHM).') + '</div>' +
                             '<div class="card-credentials-preview">' + credentialsList + '</div>' +
                             '<div class="card-actions-bar">' +
                                 '<button type="button" class="btn-view-profile" onclick="openFacultyModal(\'' + member.id + '\')">' +

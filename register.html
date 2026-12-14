@@ -4,8 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>طلب التسجيل - الجامعة العالمية الافتراضية</title>
-    <link rel="icon" type="image/png" href="Albums/University_Assets/university-brand-mark.png">
+    <title>طلب التسجيل - الأكاديمية العالمية الافتراضية للطب الشمولي والعلوم التطبيقية | VIAHM</title>
+    <meta name="description" content="نموذج التسجيل الأكاديمي في الأكاديمية العالمية الافتراضية للطب الشمولي والعلوم التطبيقية (VIAHM)">
+    <link rel="icon" type="image/png" href="Albums/University_Assets/viahm-favicon.png">
     <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
@@ -65,7 +66,7 @@
             text-align: center;
             margin-bottom: 30px;
         }
-        .register-header img { max-width: 120px; margin-bottom: 15px; }
+        .register-header img { max-width: 110px; border-radius: 50%; border: 2px solid var(--gold-main); margin-bottom: 15px; }
         .register-header h1 {
             font-size: 1.6rem;
             color: var(--primary-color);
@@ -106,7 +107,7 @@
             box-shadow: 0 4px 12px rgba(0,0,0,0.2);
         }
         .reg-type-btn:hover:not(.active) {
-            background: rgba(44,23,8,0.08);
+            background: rgba(15,81,50,0.08);
             color: var(--primary-color);
         }
 
@@ -248,9 +249,9 @@
         <div class="register-card">
             <div class="register-header">
                 <a href="index.html">
-                    <img src="Albums/University_Assets/university-full-emblem.png" alt="University Logo">
+                    <img src="Albums/University_Assets/viahm-emblem.png" alt="شعار الأكاديمية (VIAHM)">
                 </a>
-                <h1>طلب التسجيل في الجامعة</h1>
+                <h1>طلب التسجيل في الأكاديمية (VIAHM)</h1>
                 <p>اختر نوع الحساب المناسب وأكمل بياناتك للانضمام إلينا</p>
             </div>
 
@@ -311,6 +312,7 @@
                         <label><i class="fas fa-book"></i> البرنامج / المقرر المطلوب *</label>
                         <select required>
                             <option value="" disabled selected>اختر البرنامج الدراسي...</option>
+                            <option>مرحلة البكالوريوس في الطب الشمولي والعلوم التطبيقية (120 ساعة معتمدة)</option>
                             <option>مدرسة الإدراك وتطوير القدرات العقلية</option>
                             <option>مدرسة الصحة النفسية</option>
                             <option>مدرسة الطب الشمولي</option>
@@ -333,14 +335,14 @@
                         </select>
                     </div>
                     <div class="form-group full-width">
-                        <label><i class="fas fa-comment-alt"></i> لماذا تريد الانضمام للجامعة؟</label>
+                        <label><i class="fas fa-comment-alt"></i> لماذا تريد الانضمام للأكاديمية؟</label>
                         <textarea placeholder="أخبرنا عن أهدافك من الانتساب..."></textarea>
                     </div>
                 </div>
 
                 <div class="terms-check">
                     <input type="checkbox" id="terms-student" required>
-                    <label for="terms-student">أوافق على <a href="ethics.html">شروط الانضمام وأخلاقيات الممارسة</a> للجامعة العالمية الافتراضية.</label>
+                    <label for="terms-student">أوافق على <a href="ethics.html">شروط الانضمام وأخلاقيات الممارسة</a> للأكاديمية العالمية الافتراضية للطب الشمولي والعلوم التطبيقية (VIAHM).</label>
                 </div>
 
                 <button type="submit" class="btn btn-primary btn-submit-reg">
@@ -409,7 +411,7 @@
                 </div>
                 <div class="form-group">
                     <label><i class="fas fa-comment-alt"></i> رسالة التقديم *</label>
-                    <textarea required placeholder="اشرح لماذا تريد الانضمام كمدرب في جامعتنا، وما الذي ستقدمه للطلاب..."></textarea>
+                    <textarea required placeholder="اشرح لماذا تريد الانضمام كمدرب في أكاديميتنا، وما الذي ستقدمه للطلاب..."></textarea>
                 </div>
 
                 <div class="terms-check">
@@ -426,7 +428,7 @@
             <form class="reg-form" id="form-affiliate" onsubmit="handleSubmit(event, 'affiliate')">
                 <div class="info-note">
                     <i class="fas fa-info-circle"></i>
-                    <span>برنامج التسويق بالعمولة يتيح لك كسب عمولة على كل طالب تنضم بواسطتك للجامعة.</span>
+                    <span>برنامج التسويق بالعمولة يتيح لك كسب عمولة على كل طالب تنضم بواسطتك للأكاديمية.</span>
                 </div>
 
                 <p class="reg-section-title">بياناتك الشخصية</p>
@@ -462,7 +464,7 @@
                         </select>
                     </div>
                     <div class="form-group full-width">
-                        <label><i class="fas fa-comment-alt"></i> كيف ستروّج للجامعة؟</label>
+                        <label><i class="fas fa-comment-alt"></i> كيف ستروّج للأكاديمية؟</label>
                         <textarea placeholder="اشرح أسلوبك في التسويق..."></textarea>
                     </div>
                 </div>

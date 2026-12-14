@@ -4,8 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>تسجيل الدخول - الجامعة العالمية الافتراضية</title>
-    <link rel="icon" type="image/png" href="Albums/University_Assets/university-brand-mark.png">
+    <title>تسجيل الدخول - الأكاديمية العالمية الافتراضية للطب الشمولي والعلوم التطبيقية | VIAHM</title>
+    <meta name="description" content="تسجيل الدخول إلى البوابة الإلكترونية للأكاديمية العالمية الافتراضية للطب الشمولي والعلوم التطبيقية (VIAHM)">
+    <link rel="icon" type="image/png" href="Albums/University_Assets/viahm-favicon.png">
     <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
@@ -43,7 +44,9 @@
             margin-bottom: 30px;
         }
         .login-logo {
-            max-width: 160px;
+            max-width: 120px;
+            border-radius: 50%;
+            border: 2px solid var(--gold-main);
             margin-bottom: 15px;
         }
         .login-header h2 {
@@ -87,7 +90,7 @@
             box-shadow: 0 4px 12px rgba(0,0,0,0.2);
         }
         .type-btn:hover:not(.active) {
-            background: rgba(44,23,8,0.08);
+            background: rgba(15,81,50,0.08);
             color: var(--primary-color);
         }
         .login-form .form-group {
@@ -193,10 +196,10 @@
     <div class="login-container">
         <div class="login-header">
             <a href="index.html">
-                <img src="Albums/University_Assets/university-full-emblem.png" alt="University Logo" class="login-logo">
+                <img src="Albums/University_Assets/viahm-emblem.png" alt="شعار الأكاديمية (VIAHM)" class="login-logo">
             </a>
             <h2>تسجيل الدخول للنظام</h2>
-            <p>مرحباً بك في الجامعة العالمية الافتراضية للطب الشمولي</p>
+            <p>مرحباً بك في الأكاديمية العالمية الافتراضية للطب الشمولي والعلوم التطبيقية (VIAHM)</p>
         </div>
 
         <!-- Account Type Selector -->
@@ -220,7 +223,7 @@
 
             <div class="form-group">
                 <label for="email"><i class="fas fa-envelope"></i> البريد الإلكتروني</label>
-                <input type="email" id="email" required placeholder="أدخل بريدك الإلكتروني الجامعي">
+                <input type="email" id="email" required placeholder="أدخل بريدك الإلكتروني الأكاديمي">
             </div>
 
             <div class="form-group">
