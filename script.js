@@ -304,16 +304,16 @@ document.addEventListener('DOMContentLoaded', () => {
 
         const replies = {
             specializations: {
-                ar: "تخصصاتنا تشمل: فقه الطب الشمولي، مدرسة الإدراك، الصحة النفسية الشمولية، الإسعافات الطبية المتقدمة، وعلوم الأعشاب والزيوت.",
-                en: "Our specializations include: Holistic Medicine Jurisprudence, School of Perception, Holistic Mental Health, Advanced Medical First Aid, and Herbal & Oil Sciences."
+                ar: "تقدم الأكاديمية برنامج البكالوريوس في الطب الشمولي والعلوم التطبيقية (14 مقرراً علمياً في 3 مستويات / 6 فصول دراسية) بمسار نظامي (3 سنوات) أو متسارع (سنة ونصف)، والانطلاقة الرسمية السبت 2 يناير 2027م بإشراف 11 محاضراً وباحثاً من 7 دول.",
+                en: "VIAHM offers a Bachelor's Program in Holistic Medicine & Applied Sciences (14 integrated courses across 3 levels / 6 semesters) via Regular (3 years) or Accelerated (1.5 years) tracks, launching Saturday Jan 2, 2027 with 11 lecturers from 7 countries."
             },
             registration: {
-                ar: "يمكنك التسجيل عبر الضغط على زر 'سجل الآن' في القائمة الرئيسية أو عبر التواصل مباشرة مع قسم القبول والتسجيل.",
-                en: "You can register by clicking the 'Register Now' button in the main menu or by contacting the Admissions and Registration Department directly."
+                ar: "التسجيل مفتوح للبكالوريوس (الانطلاقة 2/1/2027) عبر صفحة التسجيل أو بإرسال الأوراق الثبوتية عبر واتساب الإعلام والتسجيل: د. نور العابد (+963 968 901 363) ود. ريا الشرياني (+968 7695 0239). كما يفتح الباب للمختصين من حملة الشهادات العليا للانضمام كمحاضرين بعد التدريب في قاعة الدراسات العليا.",
+                en: "Bachelor's registration (launch Jan 2, 2027) is open via the registration page or WhatsApp Admissions: Dr. Nour Al-Abed (+963 968 901 363) & Dr. Raya Al-Shariani (+968 7695 0239). Higher-degree specialists may also apply to join as lecturers with prior training in the Graduate Studies Hall."
             },
             accreditation: {
-                ar: "شهاداتنا موثقة ومعتمدة أكاديمياً وفق نظام الساعات المعتمد، وتصدر بالتعاون مع كبرى المؤسسات التدريبية في مجال الطب التكميلي.",
-                en: "Our certificates are documented and academically accredited according to the credit hour system, issued in cooperation with major training institutions in the field of complementary medicine."
+                ar: "رسوم البكالوريوس الإجمالية 1,500$ (250$ فصلياً / 500$ سنوياً) وتشمل الشهادة الدولية الصادرة عن إحدى الأكاديميات في الدول الأوروبية، مع حسم 10% للتزكية بعد السنة الأولى. أما رسوم الماجستير والدكتوراه فتُحدد قريباً بقرار من لجنة المناهج.",
+                en: "Total Bachelor's tuition is $1,500 ($250/semester, $500/year), including an international certificate issued by a European academy, plus a 10% referral discount after Year 1. Master's and PhD fees are pending official Curriculum Committee approval."
             }
         };
 

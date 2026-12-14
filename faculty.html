@@ -844,20 +844,20 @@
             <!-- Stats Strip -->
             <div class="faculty-stats-strip">
                 <div class="stat-item">
-                    <div class="stat-number" id="statTotalCadres">12</div>
-                    <div class="stat-label">كادر وأستاذ معتمد</div>
+                    <div class="stat-number" id="statBachelorCadres">11</div>
+                    <div class="stat-label">محاضراً وباحثاً للبكالوريوس</div>
                 </div>
                 <div class="stat-item">
-                    <div class="stat-number">6</div>
-                    <div class="stat-label">تخصصات علاجية وطبية</div>
+                    <div class="stat-number">14</div>
+                    <div class="stat-label">مقرراً علمياً متكاملاً</div>
                 </div>
                 <div class="stat-item">
-                    <div class="stat-number">5</div>
+                    <div class="stat-number">7</div>
                     <div class="stat-label">دول عربية وإقليمية</div>
                 </div>
                 <div class="stat-item">
-                    <div class="stat-number">100%</div>
-                    <div class="stat-label">اعتمادات وتراخيص دولية</div>
+                    <div class="stat-number">6</div>
+                    <div class="stat-label">قيادة وإشراف أكاديمي</div>
                 </div>
             </div>
         </div>
@@ -880,9 +880,13 @@
                     <span>جميع الكوادر</span>
                     <span class="count-tag" id="count-all">0</span>
                 </button>
+                <button class="filter-pill" data-filter="bachelor">
+                    <span><i class="fas fa-graduation-cap" style="color: var(--gold-accent);"></i> كادر البكالوريوس (2027)</span>
+                    <span class="count-tag" id="count-bachelor">11</span>
+                </button>
                 <button class="filter-pill" data-filter="leadership">
                     <span><i class="fas fa-landmark" style="color: var(--gold-accent);"></i> قيادة الأكاديمية</span>
-                    <span class="count-tag" id="count-leadership">0</span>
+                    <span class="count-tag" id="count-leadership">6</span>
                 </button>
                 <button class="filter-pill" data-filter="herbal">
                     <span>علم الأعشاب والعقاقير</span>
@@ -914,9 +918,32 @@
 
     <!-- Faculty Cards Grid -->
     <main class="faculty-grid-container">
+        <!-- Academic Leadership Strip -->
+        <section style="background: #ffffff; border: 1px solid var(--border-gold); border-radius: 16px; padding: 22px 24px; margin-bottom: 28px; box-shadow: var(--shadow-sm);">
+            <h2 style="font-family: 'Amiri', serif; color: var(--primary-navy); margin: 0 0 14px; font-size: 1.5rem;">
+                <i class="fas fa-landmark" style="color: var(--gold-accent); margin-inline-end: 8px;"></i>
+                القيادة الأكاديمية والإشراف العلمي
+            </h2>
+            <div id="leadershipGrid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px;"></div>
+        </section>
+
         <div class="faculty-grid" id="facultyGrid">
             <!-- Dynamic JavaScript Render -->
         </div>
+
+        <!-- Open Call for Lecturers -->
+        <section style="margin-top: 38px; background: linear-gradient(135deg, #071910, #0F5132); color: #ffffff; border: 2px solid var(--gold-accent); border-radius: 16px; padding: 28px; text-align: center; box-shadow: var(--shadow-md);">
+            <h3 style="font-family: 'Amiri', serif; color: var(--gold-light); font-size: 1.65rem; margin: 0 0 10px;">
+                <i class="fas fa-chalkboard-teacher" style="margin-inline-end: 8px;"></i>
+                دعوة مفتوحة للانضمام إلى الكادر التدريسي
+            </h3>
+            <p style="color: #e2ede7; font-size: 1rem; max-width: 780px; margin: 0 auto 18px; line-height: 1.8;">
+                كل مختص متحصل على شهادة عليا ويرغب بالانضمام إلى صرح الأكاديمية كمحاضر فالباب مفتوح أمامه للتسجيل، حيث سيتلقى قبل مباشرة التدريس برنامجاً تدريبياً وتأهيلياً متخصصاً في <strong>قاعة الدراسات العليا</strong>.
+            </p>
+            <a href="register.html?type=doctor" class="btn-view-profile" style="display: inline-flex; max-width: 280px; background: var(--gold-accent); color: #071910; border-color: var(--gold-accent); text-decoration: none;">
+                <i class="fas fa-user-plus"></i> قدّم طلب الانضمام كمحاضر الآن
+            </a>
+        </section>
     </main>
 
     <!-- Interactive Profile / CV Modal -->
@@ -1069,6 +1096,9 @@
                     '<h4 class="modal-section-title"><i class="fas fa-graduation-cap"></i> المؤهلات الأكاديمية والشهادات والاعتمادات</h4>' +
                     '<ul class="modal-credentials-list">' + credentialsHtml + '</ul>' +
                 '</div>' +
+                ((member.bachelorCourses && member.bachelorCourses.length > 0)
+                    ? '<div><h4 class="modal-section-title"><i class="fas fa-book-open"></i> المقررات المسندة في برنامج البكالوريوس (14 مقرراً)</h4><ul class="modal-credentials-list">' + member.bachelorCourses.map(c => '<li class="modal-credential-item"><i class="fas fa-book" style="color: var(--primary-navy);"></i><span>' + c + '</span></li>').join('') + '</ul></div>'
+                    : '') +
                 (contactsHtml ? '<div><h4 class="modal-section-title"><i class="fas fa-address-book"></i> قنوات التواصل والمعلومات الرسمية</h4><div class="modal-contact-grid">' + contactsHtml + '</div></div>' : '');
 
             modalOverlay.classList.add('active');
@@ -1112,6 +1142,21 @@
                     countLeadership.textContent = window.facultyData.filter(m => m.badgeType === 'leadership').length;
                 }
 
+                const countBachelor = document.getElementById('count-bachelor');
+                if (countBachelor) {
+                    countBachelor.textContent = window.facultyData.filter(m => m.isBachelorFaculty).length;
+                }
+
+                const leadershipGrid = document.getElementById('leadershipGrid');
+                if (leadershipGrid && window.academicLeadership) {
+                    leadershipGrid.innerHTML = window.academicLeadership.map(item =>
+                        '<div style="background: #f8faf9; border: 1px solid #e2ebe5; border-right: 4px solid var(--gold-accent); border-radius: 10px; padding: 10px 14px;">' +
+                            '<div style="font-size: 0.78rem; color: var(--gold-dark); font-weight: 700;">' + item.order + '. ' + item.role + '</div>' +
+                            '<div style="font-size: 1rem; color: var(--primary-navy); font-weight: 800;">' + item.name + ' <span style="font-size: 0.82rem; font-weight: 600; color: #5e6b7d;">(' + item.country + ')</span></div>' +
+                        '</div>'
+                    ).join('');
+                }
+
                 ['herbal', 'chiropractic', 'neuro', 'rehab', 'nutrition', 'psychology'].forEach(cat => {
                     const el = document.getElementById('count-' + cat);
                     if (el) {
@@ -1128,6 +1173,8 @@
                     let matchesCategory = true;
                     if (currentFilter === 'leadership') {
                         matchesCategory = member.badgeType === 'leadership';
+                    } else if (currentFilter === 'bachelor') {
+                        matchesCategory = Boolean(member.isBachelorFaculty);
                     } else if (currentFilter !== 'all') {
                         matchesCategory = member.category === currentFilter;
                     }
@@ -1164,11 +1211,17 @@
                         ? '<img src="' + member.photo + '" alt="' + member.nameAr + '" class="faculty-avatar-img" onerror="onAvatarImgError(this, \'' + member.initials + '\')">'
                         : '<span class="faculty-avatar-monogram">' + member.initials + '</span>';
                     
-                    const credentialsList = (member.credentials && member.credentials.length > 0)
-                        ? member.credentials.slice(0, 2).map(c => 
+                    const credentialsList = (member.bachelorCourses && member.bachelorCourses.length > 0)
+                        ? '<div style="font-size: 0.78rem; color: var(--primary-navy); font-weight: 800; margin-bottom: 6px;"><i class="fas fa-book-open" style="color: var(--gold-accent); margin-inline-end: 5px;"></i>المقررات المسندة:</div>' +
+                          member.bachelorCourses.slice(0, 3).map(c =>
                             '<div class="credentials-item"><i class="fas fa-check-circle"></i><span>' + c + '</span></div>'
-                          ).join('')
-                        : '<div class="credentials-item"><i class="fas fa-certificate"></i><span>معتمد وموثق لدى المجلس العلمي للأكاديمية</span></div>';
+                          ).join('') +
+                          (member.bachelorCourses.length > 3 ? '<div style="font-size: 0.76rem; color: var(--gold-dark); font-weight: 700; margin-top: 4px;">+ ' + (member.bachelorCourses.length - 3) + ' مقررات أخرى (عرض السيرة الكاملة)</div>' : '')
+                        : ((member.credentials && member.credentials.length > 0)
+                            ? member.credentials.slice(0, 2).map(c => 
+                                '<div class="credentials-item"><i class="fas fa-check-circle"></i><span>' + c + '</span></div>'
+                              ).join('')
+                            : '<div class="credentials-item"><i class="fas fa-certificate"></i><span>معتمد وموثق لدى المجلس العلمي للأكاديمية</span></div>');
 
                     let contactButtons = '';
                     if (member.phone) {
