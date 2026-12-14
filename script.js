@@ -339,10 +339,27 @@ document.addEventListener('DOMContentLoaded', () => {
             zoomControl: false
         });
 
-        // Use standard clear tiles (Light style)
-        L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-            attribution: '&copy; OpenStreetMap contributors'
+        // Free public light-gray canvas tiles (no API key or watermark) for the gold-on-black CSS filter
+        const baseTiles = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
+            attribution: '&copy; Esri',
+            maxZoom: 16
         }).addTo(map);
+
+        const labelTiles = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}', {
+            maxZoom: 16
+        }).addTo(map);
+
+        // Automatic fallback to standard OpenStreetMap if Esri tiles fail to load
+        let fallbackActive = false;
+        baseTiles.on('tileerror', () => {
+            if (fallbackActive) return;
+            fallbackActive = true;
+            map.removeLayer(baseTiles);
+            map.removeLayer(labelTiles);
+            L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                attribution: '&copy; OpenStreetMap contributors'
+            }).addTo(map);
+        });
 
         function createCustomIcon(colorClass) {
             const isStar = colorClass === 'gold';
@@ -355,10 +372,11 @@ document.addEventListener('DOMContentLoaded', () => {
         }
 
         const adminLocations = [
-            { key: 'yemen', coords: [15.5527, 48.5164] },
-            { key: 'algeria', coords: [28.0339, 1.6596] },
             { key: 'syria', coords: [34.8021, 38.9968] },
-            { key: 'iraq', coords: [33.2232, 43.6793] }
+            { key: 'algeria', coords: [28.0339, 1.6596] },
+            { key: 'iraq', coords: [33.2232, 43.6793] },
+            { key: 'jordan', coords: [30.5852, 36.2384] },
+            { key: 'oman', coords: [21.4735, 55.9754] }
         ];
 
         const studentLocations = [
@@ -366,7 +384,6 @@ document.addEventListener('DOMContentLoaded', () => {
             { key: 'egypt', coords: [26.8206, 30.8025] },
             { key: 'morocco', coords: [31.7917, -7.0926] },
             { key: 'tunisia', coords: [33.8869, 9.5375] },
-            { key: 'jordan', coords: [30.5852, 36.2384] },
             { key: 'uae', coords: [23.4241, 53.8478] },
             { key: 'qatar', coords: [25.3548, 51.1839] },
             { key: 'turkey', coords: [38.9637, 35.2433] },
