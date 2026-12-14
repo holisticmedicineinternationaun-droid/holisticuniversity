@@ -6,7 +6,7 @@
 ### 📌 البيانات الشخصية والاتصال:
 * **الاسم الكامل:** ليلى سكاك (Leila Sakkak)
 * **المنصب الأكاديمي:** الوكيل العلمي للجامعة العالمية الافتراضية للطب الشمولي والعلوم التطبيقية (Scientific Agent – International Virtual University for Holistic Medicine and Applied Sciences)
-* **التخصص:** ماجستير في التغذية العلاجية (Master in Clinical Nutrition)
+* **التخصص:** ماجستير في التغذية العلاجية (Master in Therapeutic Nutrition)
 * **رقم الجوال:** +213 664 083 947
 * **البريد الإلكتروني:** trainerleila26@gmail.com
 * **تيليجرام:** t.me/profleila
@@ -21,7 +21,7 @@
 
 ### 🎓 المؤهلات الأكاديمية:
 1. **بكالوريوس في الطب الشمولي** – الجامعة العالمية للطب الشمولي (Bachelor's Degree in Holistic Medicine – International University for Holistic Medicine).
-2. **ماجستير في التغذية العلاجية** – الجامعة العالمية للطب الشمولي (Master's Degree in Clinical Nutrition – International University for Holistic Medicine).
+2. **ماجستير في التغذية العلاجية** – الجامعة العالمية للطب الشمولي (Master's Degree in Therapeutic Nutrition – International University for Holistic Medicine).
 3. **دبلوم مهني معتمد (دراسات عليا) في علم المسارات العصبية** وفق منهج الطب الشمولي – الجامعة العالمية الافتراضية للطب الشمولي والعلوم التطبيقية (Certified Professional Post-Graduate Diploma in Neural Pathways).
 4. **شهادة مدرب دولي معتمد (تخصص: علم المسارات العصبية)** – جامعة أكسفورد، المملكة المتحدة (Certified International Trainer – Oxford University).
 5. **دراسات عليا في الصحافة** (Postgraduate Certificate in Journalism).
