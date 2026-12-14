@@ -1,11 +1,11 @@
 @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap');
 
 :root {
-  --primary: #1E3A8A; /* Academic Blue */
-  --secondary: #D97706; /* Gold/Amber */
-  --bg-color: #f4f7f6;
-  --text-dark: #1f2937;
-  --text-light: #4b5563;
+  --primary: #0F5132; /* Dark Emerald Green */
+  --secondary: #D4AF37; /* Metallic Gold */
+  --bg-color: #F6FAF8;
+  --text-dark: #16231C;
+  --text-light: #4a5d52;
   --white: #ffffff;
 }
 
@@ -25,13 +25,14 @@ body {
 
 /* Header */
 .magazine-header {
-  background: var(--primary);
+  background: linear-gradient(135deg, #060908 0%, #0F5132 100%);
   color: var(--white);
   padding: 3rem 1rem;
   text-align: center;
   position: relative;
   overflow: hidden;
-  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  border-bottom: 4px solid var(--secondary);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.15);
 }
 
 .beta-badge {
